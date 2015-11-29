@@ -22,7 +22,7 @@ After enabling HTTPS traffic decryption, Fiddler generates a self-signed root ce
 
 When capturing Outlook/Exchange traffic, you may want to filter out the non-Outlook/Exchange traffic. The *Filters* tab, which, along with other tabs, is located on the right side of the Fiddler user-interface, provides a variety of filtering options. The filters that you configure are applied against traffic as it is captured. The screenshot in Figure 1 shows an example of a filter that removes all traffic that is not hosted by outlook.office365.com. The particular host that your Outlook client uses may be different.
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 **Figure 1: A filter that that removes all traffic that is not hosted by outlook.office365.com**
 
@@ -34,7 +34,7 @@ Each request from the Outlook client and the corresponding response from the Exc
 
 Certain information about a web session is displayed in the columns of the Web Sessions List. For the MAPI over HTTP protocol, a column labeled *MS Protocol* is displayed to specify the top-level protocol that is being used for the session. The screenshot in Figure 2 shows two MAPI over HTTP sessions: one on the Mailbox server endpoint (session #123), indicated by "/mapi/emsmdb/" at the beginning of the URL, and the other on the Address Book server endpoint (session # 114), indicated by "/mapi/nspi/" at the beginning of the URL.
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 **Figure 2: A view of the Web Sessions List showing two MAPI over HTTP sessions**
 
@@ -46,10 +46,12 @@ You can use the MAPI Inspector to view the request and the response of a MAPI ov
 
 The request and response appear in the top panel and bottom panel, respectively, of the MAPI Inspector. Within each panel, the MAPI Inspector displays the parsed data on the left side and the raw data on the right side. The screenshot in Figure 3 shows the request and response in the MAPI Inspector.
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 **Figure 3: The MAPI Inspector displays the request and the response of a MAPI over HTTP session**
 
 The request/response data is parsed into fields according to [MS-OXCMAPIHTTP section 2.2.4](https://msdn.microsoft.com/en-us/library/dn530820(v=exchg.80).aspx) for the Mailbox server endpoint and according to [MS-OXCMAPIHTTP section 2.2.5](https://msdn.microsoft.com/en-us/library/dn530878(v=exchg.80).aspx) for the Address Book server endpoint. If a field has subfields, the field's name is preceded by a plus sign, which can be clicked to expose the subfields and their values. The screenshot in Figure 4 shows fields expanded to expose their subfields.
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+XXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
 **Figure 4: A field's subfields can be exposed by expanding the field**
