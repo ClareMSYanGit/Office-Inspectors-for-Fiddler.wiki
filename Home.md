@@ -6,7 +6,7 @@ Table of Contents:
 
 - [Configuring Fiddler to Capture Outlook/Exchange Traffic](#configuring-fiddler-to-capture-outlook/Exchange-traffic)
 - [Viewing Outlook/Exchange Traffic](#viewing-outlook/Exchange-traffic)
-- [Viewing Request and Response](#viewing-request-and-response)
+- [Viewing the Request and the Response of a Session](#viewing-the-request-and-the-response-of-a-session)
 
 ##Configuring Fiddler to Capture Outlook/Exchange Traffic
 
@@ -40,7 +40,7 @@ XXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 For complete details about how to use the Web Sessions List to aid analysis of HTTP traffic, see the Fiddler Help documentation or consult the book, Debugging with Fiddler, by Eric Lawrence.
 
-##Viewing Request and Response
+##Viewing the Request and the Response of a Session
 
 You can use the MAPI Inspector to view the request and the response of a MAPI over HTTP session. The MAPI Inspector is located on the *Inspectors* tab. To view the request/response of a particular MAPI over HTTP session that is displayed in the Web Sessions List, double-click on the session or select the session and press enter. Either of these actions activates the MAPI Inspector.
 
