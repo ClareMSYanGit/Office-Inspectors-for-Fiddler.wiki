@@ -5,7 +5,7 @@ The Messaging Application Programming Interface (MAPI) Inspector for [Fiddler](h
 Table of Contents:
 
 - [Configuring Fiddler to Capture Outlook/Exchange Traffic](#configuring-fiddler-to-capture-outlook-exchange-traffic)
-- [Viewing Outlook/Exchange Traffic](#viewing-outlook-//exchange-traffic)
+- [Viewing Outlook/Exchange Traffic](#viewing-outlook-//-exchange-traffic)
 - [Viewing the Request and the Response of a Session](#viewing-the-request-and-the-response-of-a-session)
 
 ##Configuring Fiddler to Capture Outlook/Exchange Traffic
@@ -28,7 +28,7 @@ XXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 For complete details about Fiddler decryption, the Fiddler root certificate, filtering, or configuring other options in Fiddler, see the Fiddler Help documentation or consult the book, Debugging with Fiddler, by Eric Lawrence.
 
-##Viewing Outlook//Exchange Traffic
+##Viewing Outlook/Exchange Traffic
 
 Each request from the Outlook client and the corresponding response from the Exchange server compose a single transaction, which is represented as a web session in Fiddler. Each web session appears as a single entry in the Web Sessions List, which is displayed on the left side of the Fiddler user-interface.
 
