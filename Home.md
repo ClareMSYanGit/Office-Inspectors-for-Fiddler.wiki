@@ -22,18 +22,6 @@ After enabling HTTPS traffic decryption, Fiddler generates a self-signed root ce
 
 When capturing Outlook/Exchange traffic, you may want to filter out the non-Outlook/Exchange traffic. The *Filters* tab, which, along with other tabs, is located on the right side of the Fiddler user-interface, provides a variety of filtering options. The filters that you configure are applied against traffic as it is captured. The screenshot in Figure 1 shows an example of a filter that removes all traffic that is not hosted by outlook.office365.com. The particular host that your Outlook client uses may be different.
 
-![Figure1](../Wiki-Images/Figure1-filters-tab.png) 
-
-Up one level
-
-![Figure1](../../Wiki-Images/Figure1-filters-tab.png) 
-
-Up two levels
-
-![Figure1](../../../Wiki-Images/Figure1-filters-tab.png) 
-
-Up three levels
-
 ![Figure1](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/Figure1-filters-tab.png)
 
 **Figure 1: A filter that that removes all traffic that is not hosted by outlook.office365.com**
@@ -67,3 +55,12 @@ The request/response data is parsed into fields according to [MS-OXCMAPIHTTP sec
 ![Figure4](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/Figure4-expanded-fields.png)
 
 **Figure 4: A field's subfields can be exposed by expanding the field**
+
+When you select a field of the request/response body, which is displayed on the left side of the MAPI Inspector, the raw data for that field is highlighted in the raw data section, which is displayed on the right side of the MAPI Inspector. The screenshot in Figure 5 shows the raw data of the **AdditionalHeaders** field in an **Execute** response body.
+
+![Figure5](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/Figure5-highlighted-raw-data.png)
+
+**Figure 5: The raw data bytes are highlighted for the field that is selected**
+
+
+
