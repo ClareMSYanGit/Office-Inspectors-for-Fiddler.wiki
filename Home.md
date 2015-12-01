@@ -26,7 +26,7 @@ XXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 **Figure 1: A filter that that removes all traffic that is not hosted by outlook.office365.com**
 
-For complete details about Fiddler decryption, the Fiddler root certificate, filtering, or configuring other options in Fiddler, see the Fiddler Help documentation or consult the book, Debugging with Fiddler, by Eric Lawrence.
+For complete details about Fiddler decryption, the Fiddler root certificate, filtering, or configuring other options in Fiddler, see the Fiddler Help documentation or consult the book, [*Debugging with Fiddler*](http://fiddlerbook.com/book/), by Eric Lawrence.
 
 ##Viewing Outlook/Exchange Traffic
 
@@ -38,7 +38,7 @@ XXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 **Figure 2: A view of the Web Sessions List showing two MAPI over HTTP sessions**
 
-For complete details about how to use the Web Sessions List to aid analysis of HTTP traffic, see the Fiddler Help documentation or consult the book, Debugging with Fiddler, by Eric Lawrence.
+For complete details about how to use the Web Sessions List to aid analysis of HTTP traffic, see the Fiddler Help documentation or consult the book, [*Debugging with Fiddler*](http://fiddlerbook.com/book/), by Eric Lawrence.
 
 ##Viewing the Request and the Response of a Session
 
