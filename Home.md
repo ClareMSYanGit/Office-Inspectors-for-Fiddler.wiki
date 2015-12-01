@@ -56,7 +56,7 @@ You can use the MAPI Inspector to view the request and the response of a MAPI ov
 
 The request and response appear in the top panel and bottom panel, respectively, of the MAPI Inspector. Within each panel, the MAPI Inspector displays the parsed data on the left side and the raw data on the right side. The screenshot in Figure 3 shows the request and response in the MAPI Inspector.
 
-XXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![Figure3](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/Figure3-MAPI-Inspector.png)
 
 **Figure 3: The MAPI Inspector displays the request and the response of a MAPI over HTTP session**
 
