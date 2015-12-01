@@ -34,6 +34,8 @@ Up two levels
 
 Up three levels
 
+![Figure1](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/Figure1-filters-tab.png)
+
 **Figure 1: A filter that that removes all traffic that is not hosted by outlook.office365.com**
 
 For complete details about Fiddler decryption, the Fiddler root certificate, filtering, or configuring other options in Fiddler, see the Fiddler Help documentation or consult the book, [*Debugging with Fiddler*](http://fiddlerbook.com/book/), by Eric Lawrence.
@@ -44,7 +46,7 @@ Each request from the Outlook client and the corresponding response from the Exc
 
 Certain information about a web session is displayed in the columns of the Web Sessions List. For the MAPI over HTTP protocol, a column labeled *MS Protocol* is displayed to specify the top-level protocol that is being used for the session. The screenshot in Figure 2 shows two MAPI over HTTP sessions: one on the Mailbox server endpoint (session #123), indicated by "/mapi/emsmdb/" at the beginning of the URL, and the other on the Address Book server endpoint (session # 114), indicated by "/mapi/nspi/" at the beginning of the URL.
 
-![Figure2](https://github.com/OfficeDev/MAPI-Inspector-for-Fiddler/blob/master/Wiki-Images/Figure2-MSprotocol-column.png) 
+![Figure2](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/Figure2-MSprotocol-column.png) 
 
 **Figure 2: A view of the Web Sessions List showing two MAPI over HTTP sessions**
 
@@ -62,6 +64,6 @@ The request and response appear in the top panel and bottom panel, respectively,
 
 The request/response data is parsed into fields according to [MS-OXCMAPIHTTP section 2.2.4](https://msdn.microsoft.com/en-us/library/dn530820(v=exchg.80).aspx) for the Mailbox server endpoint and according to [MS-OXCMAPIHTTP section 2.2.5](https://msdn.microsoft.com/en-us/library/dn530878(v=exchg.80).aspx) for the Address Book server endpoint. If a field has subfields, the field's name is preceded by a plus sign, which can be clicked to expose the subfields and their values. The screenshot in Figure 4 shows fields expanded to expose their subfields.
 
-XXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![Figure4](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/Figure4-expanded-fields.png)
 
 **Figure 4: A field's subfields can be exposed by expanding the field**
