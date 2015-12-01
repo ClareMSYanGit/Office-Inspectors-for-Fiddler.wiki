@@ -4,8 +4,8 @@ The Messaging Application Programming Interface (MAPI) Inspector for [Fiddler](h
 
 Table of Contents:
 
-- [Configuring Fiddler to Capture Outlook and Exchange Traffic](#configuring-fiddler-to-capture-outlook-exchange-traffic)
-- [Viewing Outlook and Exchange Traffic](#viewing-outlook-exchange-traffic)
+- [Configuring Fiddler to Capture Traffic between Outlook and Exchange](#configuring-fiddler-to-capture-traffic-between-outlook-and-exchange)
+- [Viewing Traffic Between Outlook and Exchange](#viewing-traffic-between-outlook-and-exchange)
 - [Viewing the Request and the Response of a Session](#viewing-the-request-and-the-response-of-a-session)
 
 ##Configuring Fiddler to Capture Outlook/Exchange Traffic
