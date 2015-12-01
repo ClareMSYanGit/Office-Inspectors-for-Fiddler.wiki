@@ -23,6 +23,7 @@ After enabling HTTPS traffic decryption, Fiddler generates a self-signed root ce
 When capturing Outlook/Exchange traffic, you may want to filter out the non-Outlook/Exchange traffic. The *Filters* tab, which, along with other tabs, is located on the right side of the Fiddler user-interface, provides a variety of filtering options. The filters that you configure are applied against traffic as it is captured. The screenshot in Figure 1 shows an example of a filter that removes all traffic that is not hosted by outlook.office365.com. The particular host that your Outlook client uses may be different.
 
 XXXXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![Figure1-filters-tab](/Wiki-Images/Figure1-filters-tab.png) 
 
 **Figure 1: A filter that that removes all traffic that is not hosted by outlook.office365.com**
 
