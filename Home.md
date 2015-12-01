@@ -34,7 +34,7 @@ Each request from the Outlook client and the corresponding response from the Exc
 
 Certain information about a web session is displayed in the columns of the Web Sessions List. For the MAPI over HTTP protocol, a column labeled *MS Protocol* is displayed to specify the top-level protocol that is being used for the session. The screenshot in Figure 2 shows two MAPI over HTTP sessions: one on the Mailbox server endpoint (session #123), indicated by "/mapi/emsmdb/" at the beginning of the URL, and the other on the Address Book server endpoint (session # 114), indicated by "/mapi/nspi/" at the beginning of the URL.
 
-XXXXXXX XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![Figure2](https://github.com/OfficeDev/MAPI-Inspector-for-Fiddler/blob/master/Wiki-Images/Figure2-MSprotocol-column.png) 
 
 **Figure 2: A view of the Web Sessions List showing two MAPI over HTTP sessions**
 
