@@ -44,7 +44,7 @@ For complete details about how to use the Web Sessions List to aid analysis of H
 
 You can use the MAPI Inspector to view the request and the response of a MAPI over HTTP session. The MAPI Inspector is located on the *Inspectors* tab. To view the request/response of a particular MAPI over HTTP session that is displayed in the Web Sessions List, double-click on the session or select the session and press enter. Either of these actions activates the MAPI Inspector.
 
-The request and response appear in the top panel and bottom panel, respectively, of the MAPI Inspector. Within each panel, the MAPI Inspector displays the parsed data on the left side and the raw data on the right side. The screenshot in Figure 3 shows the request and response in the MAPI Inspector.
+The request and response appear in the top panel and bottom panel, respectively, of the MAPI Inspector. Within each panel, the MAPI Inspector displays the parsed data on the left side and the raw data on the right side. The screenshot in Figure 3 shows the request and response bodies for the **Connect** request type in the MAPI Inspector.
 
 ![Figure3](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/Figure3-MAPI-Inspector.png)
 
